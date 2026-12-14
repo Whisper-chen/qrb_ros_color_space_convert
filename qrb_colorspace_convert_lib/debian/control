@@ -1,0 +1,28 @@
+Source: ros-lyrical-qrb-colorspace-convert-lib-opengles
+Section: misc
+Priority: optional
+Maintainer: Vito Wang <wantao@qti.qualcomm.com>
+Build-Depends: debhelper-compat (=13),
+               ros-lyrical-ament-cmake-auto,
+               ros-lyrical-ament-lint-auto <!nocheck>,
+               ros-lyrical-ament-lint-common <!nocheck>,
+               ros-lyrical-rclcpp,
+               ros-lyrical-rclcpp-components,
+               ros-lyrical-sensor-msgs,
+               ros-lyrical-std-msgs,
+               qcom-adreno-dev
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-colorspace-convert-lib-opengles
+Architecture: any
+Depends: ${shlibs:Depends},
+         ${misc:Depends},
+         ros-lyrical-rclcpp,
+         ros-lyrical-rclcpp-components,
+         ros-lyrical-sensor-msgs,
+         ros-lyrical-std-msgs,
+         qcom-adreno-dev,
+         weston,
+         weston-autostart
+Description: Convert the color space of image between nv12 and rgb8 using OpenGLES backend

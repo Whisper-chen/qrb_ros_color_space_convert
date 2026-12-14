@@ -1,0 +1,35 @@
+Source: ros-lyrical-qrb-ros-colorspace-convert-opengles
+Section: misc
+Priority: optional
+Maintainer: Vito Wang <wantao@qti.qualcomm.com>
+Build-Depends: debhelper-compat (=13),
+               ros-lyrical-ament-cmake-auto,
+               ros-lyrical-ament-lint-auto <!nocheck>,
+               ros-lyrical-ament-lint-common <!nocheck>,
+               ros-lyrical-qrb-colorspace-convert-lib-opengles,
+               ros-lyrical-qrb-ros-transport-image-type,
+               ros-lyrical-rclcpp,
+               ros-lyrical-rclcpp-components,
+               ros-lyrical-sensor-msgs,
+               ros-lyrical-std-msgs,
+               ros-lyrical-qrb-ros-transport-point-cloud2-type,
+               ros-lyrical-qrb-ros-transport-imu-type,
+               ros-lyrical-pcl-conversions
+Homepage: 
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-ros-colorspace-convert-opengles
+Architecture: any
+Depends: ${shlibs:Depends}, 
+         ${misc:Depends},
+         ros-lyrical-qrb-colorspace-convert-lib-opengles,
+         ros-lyrical-qrb-ros-transport-image-type,
+         ros-lyrical-rclcpp,
+         ros-lyrical-rclcpp-components,
+         ros-lyrical-ros2launch,
+         ros-lyrical-sensor-msgs,
+         ros-lyrical-std-msgs,
+         ros-lyrical-qrb-ros-transport-point-cloud2-type,
+         ros-lyrical-qrb-ros-transport-imu-type,
+         ros-lyrical-pcl-conversions
+Description: Convert the color space of image between nv12 and rgb8 using OpenGLES backend
