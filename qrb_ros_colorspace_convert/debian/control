@@ -4,6 +4,8 @@ Priority: optional
 Maintainer: Vito Wang <wantao@qti.qualcomm.com>
 Build-Depends: debhelper-compat (=13),
                ros-lyrical-ament-cmake-auto,
+               qcom-adreno-egl-dev,
+               qcom-adreno-gles-dev,
                ros-lyrical-ament-lint-auto <!nocheck>,
                ros-lyrical-ament-lint-common <!nocheck>,
                ros-lyrical-qrb-colorspace-convert-lib-opengles,
