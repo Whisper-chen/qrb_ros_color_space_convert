@@ -23,6 +23,5 @@ Depends: ${shlibs:Depends},
          ros-lyrical-sensor-msgs,
          ros-lyrical-std-msgs,
          qcom-adreno-dev,
-         weston,
-         weston-autostart
+         weston
 Description: Convert the color space of image between nv12 and rgb8 using OpenGLES backend
